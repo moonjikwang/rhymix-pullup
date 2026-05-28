@@ -115,6 +115,13 @@ class PullupController extends Pullup
 		$update_args->list_order = $min_list_order - 1;
 		$update_args->update_order = $min_update_order - 1;
 
+		// Optionally refresh the published date so the document reads as freshly written.
+		// The regdate column is only updated when this value is set (see updateDocumentOrder query).
+		if ($config->update_regdate === 'Y')
+		{
+			$update_args->regdate = $now;
+		}
+
 		$oDB = DB::getInstance();
 		$oDB->begin();
 

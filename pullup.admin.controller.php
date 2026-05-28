@@ -28,6 +28,7 @@ class PullupAdminController extends Pullup
 		$config->point = max(0, intval($vars->point));
 		$config->min_days_after_write = max(0, intval($vars->min_days_after_write));
 		$config->min_days_after_bump = max(0, intval($vars->min_days_after_bump));
+		$config->update_regdate = ($vars->update_regdate === 'Y') ? 'Y' : 'N';
 
 		$target_modules = $vars->target_modules;
 		if (!is_array($target_modules))

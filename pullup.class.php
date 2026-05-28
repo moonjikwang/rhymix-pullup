@@ -16,6 +16,7 @@ class Pullup extends ModuleObject
 		'target_modules' => array(),
 		'min_days_after_write' => 0,
 		'min_days_after_bump' => 0,
+		'update_regdate' => 'N',
 	);
 
 	/**

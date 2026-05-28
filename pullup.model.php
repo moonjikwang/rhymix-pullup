@@ -31,6 +31,7 @@ class PullupModel extends Pullup
 		$config->target_modules = is_array($config->target_modules ?? null) ? $config->target_modules : array();
 		$config->min_days_after_write = intval($config->min_days_after_write ?? 0);
 		$config->min_days_after_bump = intval($config->min_days_after_bump ?? 0);
+		$config->update_regdate = ($config->update_regdate ?? 'N') === 'Y' ? 'Y' : 'N';
 		return $config;
 	}
 

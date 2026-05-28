@@ -32,6 +32,14 @@
 			</td>
 		</tr>
 		<tr>
+			<th scope="row">{$lang->pullup_update_regdate}</th>
+			<td>
+				<label class="x_inline"><input type="radio" name="update_regdate" value="Y" checked="checked"|cond="$config->update_regdate == 'Y'" /> {$lang->pullup_update_regdate_on}</label>
+				<label class="x_inline"><input type="radio" name="update_regdate" value="N" checked="checked"|cond="$config->update_regdate != 'Y'" /> {$lang->pullup_update_regdate_off}</label>
+				<p class="x_help-block">{$lang->pullup_update_regdate_help}</p>
+			</td>
+		</tr>
+		<tr>
 			<th scope="row">{$lang->pullup_target_modules}</th>
 			<td>
 				<p class="x_help-block">{$lang->pullup_target_modules_help}</p>
